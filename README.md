@@ -3,7 +3,8 @@
 This repository contains the supporting Python code for computing individualized metabolic brain networks from $^{18}\text{F}$-FDG PET imaging data.
 
 The implementation strictly follows the methodology described in:
-> **A Novel Individual Metabolic Brain Network for $^{18}\text{F}$-FDG PET Imaging** > Huang S-Y, Hsu J-L, Lin K-J and Hsiao I-T (2020)
+> **A Novel Individual Metabolic Brain Network for $^{18}\text{F}$-FDG PET Imaging**\
+> Huang S-Y, Hsu J-L, Lin K-J and Hsiao I-T (2020)\
 > *Frontiers in Neuroscience*, 14:344. doi: [10.3389/fnins.2020.00344](https://doi.org/10.3389/fnins.2020.00344)
 
 ## Overview & How It Works
@@ -19,8 +20,15 @@ The script (`mcutils.py`) extracts an individual metabolic connectivity matrix f
 
 ## Related Publications
 
-* **Previous work utilizing this framework:** [Wiley - Epilepsia Open (2023)](https://onlinelibrary.wiley.com/doi/full/10.1002/epi4.12853)
-* **Main paper (Newly Accepted):** *[Link to the newly accepted paper will be added here upon publication]*
+This framework has been applied in the following studies:
+
+> **Metabolic connectivity as a predictor of surgical outcome in mesial temporal lobe epilepsy**\
+> Strýček O, Říha P, Kojan M, Řehák Z and Brázdil M (2024)\
+> *Epilepsia Open*, 9(1):187–199. doi: [10.1002/epi4.12853](https://doi.org/10.1002/epi4.12853)
+
+> **Metabolic connectivity and memory in mesial temporal lobe epilepsy**\
+> Strýček O, Říha P, Kojan M, Brichtová E, Hummelová Z, Řehák Z and Brázdil M (2026)\
+> *Brain Communications*, 8(5):fcag365. doi: [10.1093/braincomms/fcag365](https://doi.org/10.1093/braincomms/fcag365)
 
 ## Repository Structure
 
